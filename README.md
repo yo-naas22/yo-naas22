@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi, I'm a Full-Stack Developer in Progress!
 
-<!--
-**yo-naas22/yo-naas22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Full-Stack Developer passionate about building modern web applications and solving problems through code.
 
-Here are some ideas to get you started:
+### 👨‍💻 About Me
+- 🌱 Learning Full-Stack Web Development.
+- 💻 Exploring the MERN Stack.
+- 🎯 Focused on building real-world projects.
+- 🚀 Always learning and improving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technologies & Tools
+- **Frontend:** HTML, CSS, JavaScript, React.js
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB, MySQL
+- **Tools:** Git, GitHub, VS Code
+
+### 🎯 My Goal
+To become a skilled Full-Stack Developer and build impactful applications.
+
+> Code. Learn. Build. Repeat. 🚀
+
+Thanks for visiting my profile!
